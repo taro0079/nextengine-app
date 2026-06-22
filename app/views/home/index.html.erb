@@ -1,0 +1,15 @@
+<% content_for :title, "Nextengine App" %>
+
+<% if @authentication_notice.present? %>
+  <p><%= @authentication_notice %></p>
+<% end %>
+
+<% if @authentication_error.present? %>
+  <p><%= @authentication_error %></p>
+<% end %>
+
+<p>Next Engine からの遷移時に uid と state を受け取って認証します。</p>
+
+<% if @next_engine_account.present? %>
+  <p><%= @next_engine_account.company_name %> / <%= @next_engine_account.uid %></p>
+<% end %>
